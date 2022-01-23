@@ -13,5 +13,5 @@ Bug issue must be assigned to a dev to fix the problem. Bug branch contains fixe
 Once bug is fixed - bug issue ought to be closed.
 
 #### Examples
-* `feature/ITF-01-01 - feature issue branch with new features related to ITF-01-01 ticket`
-* `bug/ITF-02-01 - bug issue branch related to ITF-02-01 ticket`
+* `feature/ITF-01-01` - feature issue branch with new features related to ITF-01-01 ticket
+* `bug/ITF-02-01` - bug issue branch related to ITF-02-01 ticket
