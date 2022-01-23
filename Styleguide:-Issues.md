@@ -4,7 +4,7 @@ Current naming template for branches:
 * `feature/[Issue-No]`
 * `bug/[Issue-No]`
 
-**Example branches**
+#### Example branches
 * `feature/ITF-01-02`
 * `bug/ITF-01-03`
 
