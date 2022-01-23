@@ -4,7 +4,7 @@ Currently, project has three types of branches.
 
 **Types:**
 * `main - branch to merge issue branches after pull request & review`
-* `feature - issue branch with features due to ticket task`
+* `feature - issue branch with features related to ticket task`
 
 Feature issue branches should be reviewed before merging.
 * `bug - issue branch with bugs connected to some ticket`
