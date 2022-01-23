@@ -1,4 +1,3 @@
-## Commits
 All commits concerning ticket feature need to be named/messaged due to what commit does.
 
 * `What's done?` New packages were added & User edit form implemented.
