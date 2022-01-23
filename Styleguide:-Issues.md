@@ -1,6 +1,6 @@
-All issues branches should follow rules of styling to keep consistency in git history. These branches must be created anyway. After pushing commits to a branch, developer should open pull request.
+All issues branches should follow rules of styling to keep consistency in git history. These branches must be created anyway. 
 
-Current naming template for branches: 
+Current naming template for branches:  `[branch type]/[Issue-No]`
 * `feature/[Issue-No]`
 * `bug/[Issue-No]`
 
