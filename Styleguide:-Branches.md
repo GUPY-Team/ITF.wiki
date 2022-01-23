@@ -2,7 +2,7 @@ All changes need to be created on new branches. After changes pushed, pull reque
 
 Currently, project has three types of branches.
 
-**Types:**
+#### Types:
 * `main - branch to merge issue branches after pull request & review`
 * `feature - issue branch with features related to ticket task`
 
