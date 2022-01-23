@@ -1,0 +1,2 @@
+### * `main` - branch to push and merge features after pull request & review
+### * `ITF-XX-YY - message if needed` - branch for enhancement due to ticket number (for instance: **_ITF-1-01_** or **_ITF-01-02_**)
